@@ -1,5 +1,5 @@
 {
-  "name": "grafite-bank",
+  "name": "graft-bank",
   "version": "1.0.0",
   "description": "Sistema de controle de acesso de um banco fictício — trabalho escolar.",
   "main": "server.js",

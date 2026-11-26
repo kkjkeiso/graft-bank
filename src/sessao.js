@@ -2,7 +2,7 @@ const crypto = require('crypto');
 const { ler } = require('./db');
 const { temPermissao } = require('./permissoes');
 
-const COOKIE = 'grafite_sessao';
+const COOKIE = 'graft_sessao';
 const sessoes = new Map();
 
 function lerToken(req) {

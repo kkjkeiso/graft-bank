@@ -34,4 +34,4 @@ app.get('/admin', (req, res) => {
 app.use(express.static(path.join(__dirname, 'public'), { extensions: ['html'] }));
 
 garantirAdmin();
-app.listen(PORTA, () => console.log(`Grafite Bank rodando em http://localhost:${PORTA}`));
+app.listen(PORTA, () => console.log(`Graft Bank rodando em http://localhost:${PORTA}`));

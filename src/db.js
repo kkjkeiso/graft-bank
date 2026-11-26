@@ -6,7 +6,7 @@ const { PERFIS } = require('./permissoes');
 
 const ARQUIVO = path.join(__dirname, '..', 'data', 'db.json');
 const LIMITE_LOGS = 200;
-const ADMIN_PADRAO = { nome: 'Administrador', email: 'admin@grafite.bank', senha: 'admin123', perfil: 'admin' };
+const ADMIN_PADRAO = { nome: 'Administrador', email: 'admin@graft.bank', senha: 'admin123', perfil: 'admin' };
 
 function salvar(dados) {
   fs.mkdirSync(path.dirname(ARQUIVO), { recursive: true });

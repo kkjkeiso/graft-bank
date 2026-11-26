@@ -1,4 +1,4 @@
-# Grafite Bank
+# Graft Bank
 
 > Trabalho escolar: **Grupo 4**, 2º ano do Técnico em Informática.
 > Banco **fictício**, feito só para fins didáticos. Não tem nenhum uso real.
@@ -31,7 +31,7 @@ npm start
 
 Depois é só abrir **http://localhost:3000**.
 
-**Admin padrão:** `admin@grafite.bank` / `admin123`
+**Admin padrão:** `admin@graft.bank` / `admin123`
 
 Os dados ficam salvos em `data/db.json`.
 
