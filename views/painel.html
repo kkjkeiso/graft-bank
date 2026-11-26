@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/tema.js"></script>
+  <title>Painel · Grafite Bank</title>
+</head>
+<body>
+  <header class="topo">
+    <a class="logo" href="/painel">grafite</a>
+    <div class="acoes-topo">
+      <a class="botao-fantasma" id="link-admin" href="/admin" hidden>Painel admin</a>
+      <button class="botao-fantasma" id="sair" type="button">Sair</button>
+      <button class="botao-fantasma tema" type="button" aria-label="Alternar tema" title="Alternar tema">◐</button>
+    </div>
+  </header>
+
+  <main class="conteudo">
+    <section class="cabecalho">
+      <div>
+        <p class="rotulo">Painel</p>
+        <h1 id="saudacao">Olá</h1>
+      </div>
+      <span class="selo" id="perfil"></span>
+    </section>
+
+    <section class="grade">
+      <article class="cartao">
+        <p class="rotulo">Saldo disponível</p>
+        <p class="saldo" id="saldo">—</p>
+        <p class="muted pequeno" id="conta"></p>
+      </article>
+      <article class="cartao">
+        <p class="rotulo">Suas permissões</p>
+        <ul class="lista" id="permissoes"></ul>
+      </article>
+    </section>
+
+    <section class="cartao tabela" id="secao-clientes" hidden>
+      <div class="secao-topo">
+        <h2>Clientes</h2>
+        <span class="muted pequeno" id="total-clientes"></span>
+      </div>
+      <div class="tabela-wrap">
+        <table>
+          <thead><tr><th>Nome</th><th>E-mail</th><th>Conta</th><th>Saldo</th><th>Status</th></tr></thead>
+          <tbody id="clientes"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="/js/comum.js"></script>
+  <script src="/js/painel.js"></script>
+</body>
+</html>

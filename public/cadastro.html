@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/tema.js"></script>
+  <title>Criar conta · Grafite Bank</title>
+</head>
+<body>
+  <header class="topo">
+    <a class="logo" href="/">grafite</a>
+    <button class="botao-fantasma tema" type="button" aria-label="Alternar tema" title="Alternar tema">◐</button>
+  </header>
+
+  <main class="centro">
+    <form class="cartao formulario" id="form-cadastro" novalidate>
+      <h1>Criar conta</h1>
+      <p class="sub">Leva menos de um minuto.</p>
+      <label>Nome completo<input type="text" name="nome" autocomplete="name" required></label>
+      <label>E-mail<input type="email" name="email" autocomplete="email" required></label>
+      <label>Senha<input type="password" name="senha" autocomplete="new-password" minlength="6" required></label>
+      <label>Confirmar senha<input type="password" name="confirmacao" autocomplete="new-password" required></label>
+      <p class="aviso" id="aviso" hidden></p>
+      <button class="botao" type="submit">Cadastrar</button>
+      <p class="rodape-form">Já tem conta? <a href="/">Entrar</a></p>
+    </form>
+  </main>
+
+  <script src="/js/comum.js"></script>
+  <script src="/js/cadastro.js"></script>
+</body>
+</html>

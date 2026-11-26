@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/tema.js"></script>
+  <title>Administração · Grafite Bank</title>
+</head>
+<body>
+  <header class="topo">
+    <a class="logo" href="/painel">grafite</a>
+    <div class="acoes-topo">
+      <a class="botao-fantasma" href="/painel">Meu painel</a>
+      <button class="botao-fantasma" id="sair" type="button">Sair</button>
+      <button class="botao-fantasma tema" type="button" aria-label="Alternar tema" title="Alternar tema">◐</button>
+    </div>
+  </header>
+
+  <main class="conteudo">
+    <section class="cabecalho">
+      <div>
+        <p class="rotulo">Administração</p>
+        <h1>Controle de acesso</h1>
+      </div>
+      <span class="selo escuro">Administrador</span>
+    </section>
+
+    <section class="grade estatisticas" id="estatisticas"></section>
+
+    <p class="aviso" id="aviso" hidden></p>
+
+    <section class="cartao tabela">
+      <div class="secao-topo">
+        <h2>Usuários</h2>
+        <span class="muted pequeno">Altere perfis, bloqueie ou exclua contas</span>
+      </div>
+      <div class="tabela-wrap">
+        <table>
+          <thead><tr><th>Usuário</th><th>Perfil</th><th>Status</th><th>Último acesso</th><th>Ações</th></tr></thead>
+          <tbody id="usuarios"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="cartao tabela">
+      <div class="secao-topo">
+        <h2>Registro de acessos</h2>
+        <span class="muted pequeno">Últimos 200 eventos</span>
+      </div>
+      <div class="tabela-wrap">
+        <table>
+          <thead><tr><th>Data</th><th>Evento</th><th>Usuário</th><th>Detalhe</th></tr></thead>
+          <tbody id="logs"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="/js/comum.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+</html>
