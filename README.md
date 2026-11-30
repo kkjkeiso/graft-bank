@@ -8,7 +8,7 @@ Sistema de controle de acesso de um banco, com interface minimalista em preto, b
 ## Requisitos atendidos
 
 1. **Cadastro de usuário**: nome, e-mail e senha, com validação.
-2. **Login validado**: senha guardada como hash SHA-256 com *salt*. A conta é bloqueada depois de 5 tentativas erradas.
+2. **Login validado**: senha guardada como hash SHA-256 com *salt*. A conta é bloqueada depois de 5 tentativas erradas (administradores são imunes ao bloqueio, para o sistema nunca ficar sem ninguém que possa desbloquear contas).
 3. **Perfis de acesso**: Cliente, Gerente e Administrador.
 4. **Painel do administrador**: altera perfis, bloqueia, desbloqueia e exclui usuários, e mostra o registro de acessos.
 5. **Restrições por permissão**: cada perfil só acessa o que tem permissão, e isso é verificado no servidor.

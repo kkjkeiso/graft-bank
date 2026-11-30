@@ -62,7 +62,7 @@ function mostrarUsuarios(usuarios) {
         <td class="muted">${u.ultimoAcesso ? dataHora(u.ultimoAcesso) : 'Nunca'}</td>
         <td>${proprio ? '' : `
           <div class="linha-acoes">
-            <button class="botao-fantasma" data-acao="bloquear" data-id="${u.id}" data-bloqueado="${u.bloqueado}">${u.bloqueado ? 'Desbloquear' : 'Bloquear'}</button>
+            ${u.perfil === 'admin' ? '' : `<button class="botao-fantasma" data-acao="bloquear" data-id="${u.id}" data-bloqueado="${u.bloqueado}">${u.bloqueado ? 'Desbloquear' : 'Bloquear'}</button>`}
             <button class="botao-fantasma" data-acao="excluir" data-id="${u.id}">Excluir</button>
           </div>`}
         </td>

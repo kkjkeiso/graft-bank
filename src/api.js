@@ -60,6 +60,12 @@ rotas.post('/login', (req, res) => {
   }
 
   if (!conferirSenha(senha, usuario)) {
+    if (usuario.perfil === 'admin') {
+      registrarLog(dados, 'login_falhou', email);
+      salvar(dados);
+      return res.status(401).json({ erro: 'E-mail ou senha incorretos.' });
+    }
+
     usuario.tentativas += 1;
     const restantes = LIMITE_TENTATIVAS - usuario.tentativas;
 
@@ -115,10 +121,21 @@ rotas.patch('/admin/usuarios/:id', somenteAdmin, (req, res) => {
 
   const { perfil, bloqueado } = req.body;
 
+  if (perfil !== undefined && !perfilValido(perfil)) {
+    return res.status(400).json({ erro: 'Perfil inválido.' });
+  }
+
+  if (bloqueado === true && (perfil ?? alvo.perfil) === 'admin') {
+    return res.status(400).json({ erro: 'Administradores não podem ser bloqueados.' });
+  }
+
   if (perfil !== undefined) {
-    if (!perfilValido(perfil)) return res.status(400).json({ erro: 'Perfil inválido.' });
     alvo.perfil = perfil;
     registrarLog(dados, 'perfil_alterado', alvo.email, PERFIS[perfil].nome);
+    if (perfil === 'admin') {
+      alvo.bloqueado = false;
+      alvo.tentativas = 0;
+    }
   }
 
   if (typeof bloqueado === 'boolean') {
